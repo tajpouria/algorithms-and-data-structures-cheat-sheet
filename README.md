@@ -2064,6 +2064,10 @@ inOrder is useful when we want data so that it's stored in the tree.
 
 -   **child** nodes are always greater than **parent** nodes but there are no guarantees between sibling
 
+Run the Python min-heap example now, within your browser:
+
+[![Run the Python min-heap example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/tajpouria/algorithms-and-data-structures-cheat-sheet?entrypoint=python3/min_heap.py)
+
 <!-- TOC --><a name="binary-heap-parent-and-child-relations"></a>
 ### binary heap parent and child relations
 
